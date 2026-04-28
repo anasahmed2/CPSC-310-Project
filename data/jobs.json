@@ -1,0 +1,31 @@
+{
+  "upload_a60bf9ddca7249e3": {
+    "id": "upload_a60bf9ddca7249e3",
+    "status": "failed",
+    "kind": "course_offerings",
+    "message": "Missing root courses directory"
+  },
+  "upload_9e9b35e8b04aab35": {
+    "id": "upload_9e9b35e8b04aab35",
+    "status": "completed",
+    "kind": "course_offerings",
+    "message": "Dataset processing complete",
+    "stats": {
+      "files_total": 5944,
+      "files_processed": 5944,
+      "files_skipped": 0,
+      "courses_seen": 3589,
+      "courses_added": 3589,
+      "courses_modified": 0,
+      "sections_seen": 64612,
+      "sections_added": 64612,
+      "sections_modified": 0
+    }
+  },
+  "upload_05e27b6b1dd48adf": {
+    "id": "upload_05e27b6b1dd48adf",
+    "status": "completed",
+    "kind": "facilities",
+    "message": "Dataset processing complete"
+  }
+}
